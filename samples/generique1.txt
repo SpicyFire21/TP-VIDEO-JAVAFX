@@ -1,0 +1,21 @@
+# GÉNÉRIQUE DE FIN
+
+# Réalisation
+Alice Martin
+
+# Programmation
+Bob Durand
+Chloé Lefèvre
+
+# Interface JavaFX
+Équipe BUT Informatique S5
+
+# Traitement vidéo
+OpenCV et ffmpeg
+
+# Remerciements
+À toute la promotion,
+à l'IUT Belfort-Montbéliard
+et à tous ceux qui relisent leur code avant de le rendre.
+
+Merci d'avoir regardé !

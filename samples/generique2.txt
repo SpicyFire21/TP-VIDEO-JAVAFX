@@ -1,0 +1,10 @@
+# Un autre générique
+
+Un très long texte sans titre qui doit être automatiquement coupé en plusieurs lignes parce qu'il est bien trop large pour tenir sur une seule ligne de la vidéo de test.
+
+# Distribution
+Premier rôle ............ Zoé
+Second rôle ............. Théo
+Figurants ............... Les étudiants de S5
+
+# Fin
